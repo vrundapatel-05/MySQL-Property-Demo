@@ -3,7 +3,7 @@ import mysql.connector
 connection = mysql.connector.connect(
     host="localhost",
     user="root",
-    password="Vmpatel$2005",
+    password="your password",
     database="property_demo"
 )
 
